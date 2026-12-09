@@ -1,0 +1,18 @@
+[
+  {
+    "id": "launch",
+    "date": "2026-12-09",
+    "category": "Wichtig",
+    "title": "Willkommen bei LifeDistrict Roleplay",
+    "body": "Aus SpassFabrik wird LifeDistrict! Neuer Name, neues Logo, neue Website – und ein komplett überarbeitetes Regelwerk. Bitte lest euch das Regelwerk vor eurem nächsten Login vollständig durch.",
+    "author": "Projektleitung"
+  },
+  {
+    "id": "regelwerk-1-0",
+    "date": "2026-12-09",
+    "category": "Update",
+    "title": "Regelwerk 1.0 veröffentlicht",
+    "body": "Das Allgemeine, das Fraktions- und das Streamer-Regelwerk wurden neu strukturiert, vereinheitlicht und um Sanktionsrichtwerte ergänzt. Neu: Die maximale Haftstrafe beträgt 120 Hafteinheiten.",
+    "author": "Projektleitung"
+  }
+]

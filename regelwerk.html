@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Regelwerk – LifeDistrict Roleplay</title>
+  <meta name="description" content="Das offizielle Regelwerk von LifeDistrict Roleplay: Allgemeines Regelwerk, Fraktions-Regelwerk und Streamer-Regelwerk.">
+  <meta name="theme-color" content="#04060c">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="regelwerk">
+  <div id="site-header" style="height:77px"></div>
+
+  <main>
+    <section class="page-head">
+      <div class="container">
+        <span class="eyebrow">Offizielles Regelwerk</span>
+        <h1 class="display"><span class="gold-text">Regelwerk</span></h1>
+        <p>Mit dem Betreten des Servers erkennst du dieses Regelwerk verbindlich an. Nutze die Suche oder das Inhaltsverzeichnis, um schnell die passende Regel zu finden. Jede Regel lässt sich direkt verlinken.</p>
+      </div>
+    </section>
+
+    <div class="container rules-layout">
+      <aside class="rules-side" aria-label="Inhaltsverzeichnis">
+        <label class="search">
+          <span class="sr-only">Regelwerk durchsuchen</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input id="rule-search" type="search" placeholder="Regeln durchsuchen … (z. B. Geisel)" autocomplete="off">
+        </label>
+        <ul class="toc" id="toc"></ul>
+      </aside>
+
+      <div>
+        <div class="book-tabs" role="tablist" id="book-tabs"></div>
+        <div class="rules-meta" id="rules-meta"></div>
+        <div id="rules-content"></div>
+      </div>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/rules-data.js"></script>
+  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/regelwerk.js" defer></script>
+</body>
+</html>
